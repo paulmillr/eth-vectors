@@ -1,0 +1,6 @@
+preset: general
+fork: phase0
+runner: ssz_generic
+handler: progressive_containers
+suite: valid
+case: ProgressiveComplexTestStruct_zero_2

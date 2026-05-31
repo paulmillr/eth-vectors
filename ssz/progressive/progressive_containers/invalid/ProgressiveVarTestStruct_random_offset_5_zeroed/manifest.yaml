@@ -1,0 +1,6 @@
+preset: general
+fork: phase0
+runner: ssz_generic
+handler: progressive_containers
+suite: invalid
+case: ProgressiveVarTestStruct_random_offset_5_zeroed

@@ -1,0 +1,6 @@
+preset: general
+fork: phase0
+runner: ssz_generic
+handler: progressive_containers
+suite: valid
+case: ProgressiveVarTestStruct_nil_8
