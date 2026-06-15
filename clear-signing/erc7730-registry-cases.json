@@ -1,0 +1,3681 @@
+{
+  "source": "https://github.com/ethereum/clear-signing-erc7730-registry",
+  "commit": "f06846e341fb25c91e3214d6a534a3f9f4b82fd1",
+  "testCount": 508,
+  "compareCount": 226,
+  "fileCount": 655,
+  "tests": [
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV3.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV3.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV4.tests.json",
+      "index": 0,
+      "description": "Swap - chain 56"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV5.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 0,
+      "description": "1inch: AggregationRouterV6: unoswapTo"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 1,
+      "description": "1inch: AggregationRouterV6: increaseEpoch"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 2,
+      "description": "1inch: AggregationRouterV6: ethUnoswap"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 3,
+      "description": "1inch: AggregationRouterV6: swap"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 4,
+      "description": "1inch: AggregationRouterV6: ethUnoswap2"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 5,
+      "description": "1inch: AggregationRouterV6: unoswap2"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 6,
+      "description": "1inch: AggregationRouterV6: unoswap"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 7,
+      "description": "1inch: AggregationRouterV6: fillContractOrder"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 8,
+      "description": "1inch: AggregationRouterV6: cancelOrder"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 9,
+      "description": "1inch: AggregationRouterV6: unoswapTo3"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 10,
+      "description": "1inch: AggregationRouterV6: permitAndCall"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV6.tests.json",
+      "index": 11,
+      "description": "1inch: AggregationRouterV6: fillOrder"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-NativeOrderFactory.tests.json",
+      "index": 0,
+      "description": "create order - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/eip712-1inch-limit-order.tests.json",
+      "index": 0,
+      "description": "1inch limit order - swap DAI for USDC"
+    },
+    {
+      "file": "registry/1inch/tests/eip712-AggregationRouterV6.tests.json",
+      "index": 0,
+      "description": "1inch Order"
+    },
+    {
+      "file": "registry/aave/tests/calldata-WrappedTokenGatewayV3.tests.json",
+      "index": 0,
+      "description": "Supply - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-WrappedTokenGatewayV3.tests.json",
+      "index": 1,
+      "description": "Repay loan - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-WrappedTokenGatewayV3.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-WrappedTokenGatewayV3.tests.json",
+      "index": 3,
+      "description": "Borrow - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv2.tests.json",
+      "index": 0,
+      "description": "Repay loan - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv2.tests.json",
+      "index": 1,
+      "description": "Manage collateral - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv2.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 0,
+      "description": "Repay loan - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 1,
+      "description": "Manage collateral - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 3,
+      "description": "Borrow - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 4,
+      "description": "Supply - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 5,
+      "description": "Supply - chain 1"
+    },
+    {
+      "file": "registry/benqi/tests/calldata-sAVAX.tests.json",
+      "index": 0,
+      "description": "Stake AVAX - chain 43114"
+    },
+    {
+      "file": "registry/benqi/tests/calldata-sAVAX.tests.json",
+      "index": 1,
+      "description": "Request unstaking - chain 43114"
+    },
+    {
+      "file": "registry/benqi/tests/calldata-sAVAX.tests.json",
+      "index": 2,
+      "description": "Claim unstaked AVAX - chain 43114"
+    },
+    {
+      "file": "registry/benqi/tests/calldata-sAVAX.tests.json",
+      "index": 3,
+      "description": "Redeem Overdue - chain 43114"
+    },
+    {
+      "file": "registry/benqi/tests/calldata-sAVAX.tests.json",
+      "index": 4,
+      "description": "Redeem sAVAX - chain 43114"
+    },
+    {
+      "file": "registry/circle/tests/eip712-ReceiveWithAuthorization.tests.json",
+      "index": 0,
+      "description": "USDC receive authorization on Arbitrum"
+    },
+    {
+      "file": "registry/circle/tests/eip712-TransferWithAuthorization.tests.json",
+      "index": 0,
+      "description": "CoinGecko x402 v2 - USDC transfer authorization for onchain DEX pool search API"
+    },
+    {
+      "file": "registry/circle/tests/eip712-TransferWithAuthorization.tests.json",
+      "index": 1,
+      "description": "Zapper x402 v1 - USDC transfer authorization for token price API"
+    },
+    {
+      "file": "registry/circle/tests/eip712-TransferWithAuthorization.tests.json",
+      "index": 2,
+      "description": "x402Factory x402 v1 - USDC transfer authorization for text-to-speech API"
+    },
+    {
+      "file": "registry/circle/tests/eip712-TransferWithAuthorization.tests.json",
+      "index": 3,
+      "description": "SilverbackDeFi x402 v2 - USDC transfer authorization for pool analysis API"
+    },
+    {
+      "file": "registry/circle/tests/eip712-TransferWithAuthorization.tests.json",
+      "index": 4,
+      "description": "Nittarab x402 v1 - USDC transfer authorization for secret content API"
+    },
+    {
+      "file": "registry/consensus-specs/tests/calldata-DepositContract.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/degate/tests/eip712-degate.tests.json",
+      "index": 0,
+      "description": "DeGate AccountUpdate"
+    },
+    {
+      "file": "registry/degate/tests/eip712-degate.tests.json",
+      "index": 1,
+      "description": "DeGate Withdrawal"
+    },
+    {
+      "file": "registry/degate/tests/eip712-degate.tests.json",
+      "index": 2,
+      "description": "DeGate Transfer"
+    },
+    {
+      "file": "registry/dispatch/tests/eip712-dispatch.tests.json",
+      "index": 0,
+      "description": "Dispatch.xyz Follow Profile"
+    },
+    {
+      "file": "registry/ethena/tests/calldata-ethena.tests.json",
+      "index": 0,
+      "description": "Cooldown Shares - chain 1"
+    },
+    {
+      "file": "registry/ethena/tests/calldata-ethena.tests.json",
+      "index": 1,
+      "description": "Unstake - chain 1"
+    },
+    {
+      "file": "registry/figment/tests/calldata-figment-batch-deposit.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault-dev.tests.json",
+      "index": 0,
+      "description": "Stake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault-dev.tests.json",
+      "index": 1,
+      "description": "Unstake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault-dev.tests.json",
+      "index": 2,
+      "description": "Claim ftUSD rewards"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault.tests.json",
+      "index": 0,
+      "description": "Stake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault.tests.json",
+      "index": 1,
+      "description": "Unstake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault.tests.json",
+      "index": 2,
+      "description": "Claim ftUSD rewards"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem-dev.tests.json",
+      "index": 0,
+      "description": "Buy ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem-dev.tests.json",
+      "index": 1,
+      "description": "Sell ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem.tests.json",
+      "index": 0,
+      "description": "Buy ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem.tests.json",
+      "index": 1,
+      "description": "Sell ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 0,
+      "description": "List FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 1,
+      "description": "Edit FT PUT listing"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 2,
+      "description": "Remove FT PUT listing"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 3,
+      "description": "Buy FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 4,
+      "description": "Accept FT PUT offer"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftNft.tests.json",
+      "index": 0,
+      "description": "Approve pFT transfer"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftNft.tests.json",
+      "index": 1,
+      "description": "Approve pFT operator"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PositionsManager.tests.json",
+      "index": 0,
+      "description": "Deposit into lend position"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PositionsManager.tests.json",
+      "index": 1,
+      "description": "Withdraw from lend position"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PositionsManager.tests.json",
+      "index": 2,
+      "description": "Borrow from lend position"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PositionsManager.tests.json",
+      "index": 3,
+      "description": "Repay lend position"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PositionsManager.tests.json",
+      "index": 4,
+      "description": "Approve lend borrow delegate"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PositionsManager.tests.json",
+      "index": 5,
+      "description": "Approve lend engine"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PutManager.tests.json",
+      "index": 0,
+      "description": "Invest in FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PutManager.tests.json",
+      "index": 1,
+      "description": "Divest FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PutManager.tests.json",
+      "index": 2,
+      "description": "Withdraw FT from PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-SessionManager.tests.json",
+      "index": 0,
+      "description": "Create ftUSD session"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-LeverageRfqEngine.tests.json",
+      "index": 0,
+      "description": "Sign spot order"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-PftMarketplace-BuyOffer.tests.json",
+      "index": 0,
+      "description": "Make FT PUT offer"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SessionManager-FT.tests.json",
+      "index": 0,
+      "description": "Create FT session"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SessionManager-ftUSD.tests.json",
+      "index": 0,
+      "description": "Create ftUSD session"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SpotOrderCancel.tests.json",
+      "index": 0,
+      "description": "Cancel spot order"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SpotOrderCancel.tests.json",
+      "index": 1,
+      "description": "Cancel TP/SL orders"
+    },
+    {
+      "file": "registry/hyperliquid/tests/calldata-CctpExtension.tests.json",
+      "index": 0,
+      "description": "Bridge 8.08 USDC from Arbitrum to HyperEVM"
+    },
+    {
+      "file": "registry/hyperliquid/tests/eip712-withdraw.tests.json",
+      "index": 0,
+      "description": "Hyperliquid withdraw - 1 USDC"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-EURC-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-EURC-Morpho-Gauntlet-Core.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-RLUSD-Euler-Yield.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-RLUSD-Euler-Yield.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Aave-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Aave-v3.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Euler-Yield.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Euler-Yield.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-Core.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-Prime.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-USDC-Core-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-MEV-Capital.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Smokehouse-USDC-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Steakhouse-USDC-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Aave-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Compound-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Euler-Yield.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Euler-Yield.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-Prime.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-Prime.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-USDT-Core-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-USDT-Prime.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Smokehouse-USDT-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Steakhouse-USDT-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDe-Euler-Yield-USDE.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDe-Euler-Yield-USDE.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WBTC-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WETH-Aave-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WETH-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WETH-Morpho-MEV-Capital.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-cbBTC-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-kiln-batch-deposit-v2.tests.json",
+      "index": 0,
+      "description": "Stake 32ETH per validators - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-kiln-batch-deposit-v2.tests.json",
+      "index": 1,
+      "description": "Stake any amount per validator - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-kiln-batch-exit.tests.json",
+      "index": 0,
+      "description": "Request Validator Exit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-kiln-fee-splitter-factory.tests.json",
+      "index": 0,
+      "description": "Create and Stake - chain 1"
+    },
+    {
+      "file": "registry/kyberswap/tests/calldata-MetaAggregationRouterV2.tests.json",
+      "index": 0,
+      "description": "KyberSwap: MetaAggregationRouterV2: swap USDC to WFRAX"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 0,
+      "description": "Layerswap: LayerswapDepository: depositNative - 0.1 ETH"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 1,
+      "description": "Layerswap: LayerswapDepository: depositERC20 - 1 USDC"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 2,
+      "description": "Layerswap: LayerswapDepository: addToWhitelist"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 3,
+      "description": "Layerswap: LayerswapDepository: removeFromWhitelist"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 4,
+      "description": "Layerswap: LayerswapDepository: updateWhitelistedAddress"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 5,
+      "description": "Layerswap: LayerswapDepository: pause"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 6,
+      "description": "Layerswap: LayerswapDepository: unpause"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 7,
+      "description": "Layerswap: LayerswapDepository: transferOwnership"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 8,
+      "description": "Layerswap: LayerswapDepository: acceptOwnership"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 9,
+      "description": "Layerswap: LayerswapDepository: renounceOwnership"
+    },
+    {
+      "file": "registry/ledgerquest/tests/eip712-ledgerquest.tests.json",
+      "index": 0,
+      "description": "Mint"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 0,
+      "description": "Act"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 1,
+      "description": "ChangeDelegatedExecutorsConfig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 2,
+      "description": "Comment"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 3,
+      "description": "Follow"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 4,
+      "description": "follow_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 5,
+      "description": "link"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 6,
+      "description": "link_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 7,
+      "description": "mint"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 8,
+      "description": "mirror"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 9,
+      "description": "mirror_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 10,
+      "description": "Post"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 11,
+      "description": "post_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 12,
+      "description": "Quote"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 13,
+      "description": "quote_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 14,
+      "description": "set_block_status"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 15,
+      "description": "SetProfileMetadataURI"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 16,
+      "description": "set_block_status_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 17,
+      "description": "Set Follow Module"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 18,
+      "description": "set_profile_metadata_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 19,
+      "description": "Unfollow"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 20,
+      "description": "unfollow_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-token-handle-registry.tests.json",
+      "index": 0,
+      "description": "unlink_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-token-handle-registry.tests.json",
+      "index": 1,
+      "description": "unlink"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 0,
+      "description": "Request Withdrawal - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 1,
+      "description": "Request Withdrawal - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 2,
+      "description": "claim withdrawal - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 3,
+      "description": "claim withdrawals - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 4,
+      "description": "Transfer unstETH NFT - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 5,
+      "description": "Transfer unstETH NFT - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-stETH.tests.json",
+      "index": 0,
+      "description": "Approve stETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-stETH.tests.json",
+      "index": 1,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-stETH.tests.json",
+      "index": 2,
+      "description": "Transfer stETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH-referral-staker.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 0,
+      "description": "Authorize spending - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 1,
+      "description": "Wrap stETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 2,
+      "description": "Unwrap wstETH to stETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 3,
+      "description": "Transfer wstETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 4,
+      "description": "Decrease allowance - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 5,
+      "description": "Increase allowance - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 6,
+      "description": "Permit spending - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 7,
+      "description": "Transfer wstETH from sender - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 3,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 4,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 5,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 6,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lombard/tests/calldata-lbtc-mainnet.tests.json",
+      "index": 0,
+      "description": "Approve - chain 1"
+    },
+    {
+      "file": "registry/lombard/tests/calldata-lbtc-mainnet.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/lombard/tests/calldata-lbtc-mainnet.tests.json",
+      "index": 2,
+      "description": "Redeem BTC - chain 1"
+    },
+    {
+      "file": "registry/lombard/tests/calldata-lbtc-mainnet.tests.json",
+      "index": 3,
+      "description": "Send - chain 1"
+    },
+    {
+      "file": "registry/lombard/tests/eip712-network-fee-authorization-mainnet.tests.json",
+      "index": 0,
+      "description": "Lombard Network Fee Authorization"
+    },
+    {
+      "file": "registry/lombard/tests/eip712-network-fee-authorization-sepolia.tests.json",
+      "index": 0,
+      "description": "Lombard Network Fee Authorization"
+    },
+    {
+      "file": "registry/midas/tests/calldata-MinterVault.tests.json",
+      "index": 0,
+      "description": "instantly buy - chain 1"
+    },
+    {
+      "file": "registry/midas/tests/calldata-MinterVault.tests.json",
+      "index": 1,
+      "description": "instantly buy - chain 1"
+    },
+    {
+      "file": "registry/midas/tests/calldata-MinterVault.tests.json",
+      "index": 2,
+      "description": "request buying - chain 1"
+    },
+    {
+      "file": "registry/midas/tests/calldata-RedemptionVault.tests.json",
+      "index": 0,
+      "description": "instantly redeem - chain 1"
+    },
+    {
+      "file": "registry/midas/tests/calldata-RedemptionVault.tests.json",
+      "index": 1,
+      "description": "request a redemption - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-9summits-9SUSDC11Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-9summits-9SUSDC11Core.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-9summits-9SUSDC11Core.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-9summits-9SUSDC11Core.tests.json",
+      "index": 3,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 0,
+      "description": "Borrow from Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 1,
+      "description": "Repay on Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 2,
+      "description": "Supply on Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 3,
+      "description": "Supply Collateral on Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 4,
+      "description": "Withdraw from Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 5,
+      "description": "Withdraw Collateral from Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBundlerV3.tests.json",
+      "index": 0,
+      "description": "Bundler3 Multicall - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-b_protocol-reUSDC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-b_protocol-reUSDC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-b_protocol-recbBTC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 3,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDT.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDT.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDT.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtAUSDc.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtDAIcore.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtLRTcore.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtUSDAcore.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtUSDAcore.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtUSDC.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtUSDCcore.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtUSDT.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWBTCc.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWBTCc.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWBTCc.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWETH.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWETHe.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWETHe.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWETHe.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtcbBTCc.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtcbBTCc.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gteUSDc.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gteUSDc.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtmsETHc.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtmsETHc.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtmsUSDc.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtusdcf.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtusdcf.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-mhyETH.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-mhyETH.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-midasUSDC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-midasUSDC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-resolvUSDC.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-sbMorphoUSDC.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-sbMorphotBTC.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-hakutora-hUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-hakutora-hUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-hakutora-hUSDC.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-leadblock-USDC-RWA.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-leadblock-USDC-RWA.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-leadblock-USDC-RWA.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-leadblock-USDC-RWA.tests.json",
+      "index": 3,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC-USR.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC-USR.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC.eUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC.eUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC.eUSDC.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC_USD0.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC_USD0.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC_USD0.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MCcbBTC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MCcbBTC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MCwBTC.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MCwBTC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MCwETH.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-USUALUSDC+.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-pWBTC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-pWBTC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7FRAX.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7FRAX.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7USDA.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7USDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7USDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7USDC.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7WBTC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7WBTC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7cbBTC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-fxUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-fxUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-fxUSDC.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-sparkdao-spDAI.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-sparkdao-spDAI.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-sparkdao-spDAI.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqDAI.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqDAI.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqDAI.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqDAI.tests.json",
+      "index": 3,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDC.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDT.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDT.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDT.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDT.tests.json",
+      "index": 3,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqWSTETH.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqWSTETH.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqWSTETH.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqWSTETH.tests.json",
+      "index": 3,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-csUSDC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-csUSDC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-csUSDL.tests.json",
+      "index": 0,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakPYUSD.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakPYUSD.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakPYUSD.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakRUSD.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakRUSD.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakRUSD.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDQ.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDR.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDT.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDT.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDT.tests.json",
+      "index": 2,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDTlite.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDTlite.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakWBTC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakWBTC.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 3,
+      "description": "Wrap/Unwrap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 4,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 5,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 6,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 0,
+      "description": "Limit buy (Exact In) AMDon for up to 898.247698 USDC at max 449.123849357071046643 USD on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 1,
+      "description": "Limit sell (Exact In) 10.292398306774911618 ALBon at min 198.508790985784036875 USD on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 2,
+      "description": "Limit buy ENLVon for up to 105 USDT at max 0.80250155914148666 USD on BSC"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 3,
+      "description": "Limit sell 10 SLVon at min 79.475236067605668018 USD on BSC"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 4,
+      "description": "Limit buy (Exact Out) 0.001 MSFTon at max 100 USD on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 5,
+      "description": "Limit sell (Exact Out) MSFTon to receive 1 USDC at min 100 USD on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 6,
+      "description": "Cancel limit order on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenManager.tests.json",
+      "index": 0,
+      "description": "Mint 9.258010320826351 MSFTon with 3,778.299782 USDC on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenManager.tests.json",
+      "index": 1,
+      "description": "Redeem 11.074373021490512 COINon for at least 2,307.598294 USDC on Ethereum"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenManager.tests.json",
+      "index": 2,
+      "description": "Mint 3.109258722681446 GOOGLon with 1,237.919603566199981690 USDT on BSC"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenManager.tests.json",
+      "index": 3,
+      "description": "Redeem 1.0208 SLVon for at least 81.751666303999999999 USDT on BSC"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-OUSGInstantManager.tests.json",
+      "index": 0,
+      "description": "Subscribe with 70,001.493265 USDC for at least 583.5187459421566 OUSG"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-OUSGInstantManager.tests.json",
+      "index": 1,
+      "description": "Redeem 217 OUSG for at least 24,002.303129 USDC"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-USDYInstantManager.tests.json",
+      "index": 0,
+      "description": "Subscribe with 500 USDC for at least 423.7796050114516 USDY"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-USDYInstantManager.tests.json",
+      "index": 1,
+      "description": "Redeem 746.328660584049718838 USDY for at least 811.526186 USDC"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-USDYInstantManager.tests.json",
+      "index": 2,
+      "description": "Subscribe rebasing with 5,000 USDC for at least 4,800 rUSDY"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-USDYInstantManager.tests.json",
+      "index": 3,
+      "description": "Redeem rebasing 1.12866587 rUSDY for at least 0.96 USDC"
+    },
+    {
+      "file": "registry/opensea/tests/eip712-opensea.tests.json",
+      "index": 0,
+      "description": "OpenSea Listing"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-EigenPodManager.tests.json",
+      "index": 0,
+      "description": "Create EigenLayerPod - chain 1"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-P2pMessageSender.tests.json",
+      "index": 0,
+      "description": "Withdrawal message - chain 1"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-P2pOrgUnlimitedEthDepositor.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-P2pSsvProxyFactory.tests.json",
+      "index": 0,
+      "description": "Stake ETH with SSV - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 3,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 4,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 5,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 6,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 7,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 8,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/eip712-Velora-DeltaV2.tests.json",
+      "index": 0,
+      "description": "Swap order"
+    },
+    {
+      "file": "registry/paraswap/tests/eip712-paraswap.tests.json",
+      "index": 0,
+      "description": "AugustusRFQ ERC20 order"
+    },
+    {
+      "file": "registry/paraswap/tests/eip712-paraswap.tests.json",
+      "index": 1,
+      "description": "AugustusRFQ NFT order"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-arb.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-bridged-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-gmx.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-link.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-rdnt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-usds.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-usdt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-wbtc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-weth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-wsteth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-joe.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-link.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-pangolin.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-savax.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-usdt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-wbtc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-weth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-yetiswap.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-aero.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-brett.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-cbeth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-degen.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-toshi.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-usds.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-usdt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-base-wsteth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-bsc-1inch-token.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-bsc-cake.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-bsc-eth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-bsc-polkastarter-token.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-bsc-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-aave.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-lido-steth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-lido-wsteth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-link.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-usds.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-fantom-mimatic.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-fantom-wootrade.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-frax.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-lusd.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-usdt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-wbtc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-weth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-linea-wsteth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-bob.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-lusd.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-op.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-snx.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-usdt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-velo.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-wbtc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-optimism-wsteth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-aave-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-aave-weth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-bridged-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-link.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-quick.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-stmatic.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-usdt.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-wbtc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-polygon-weth.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/poap/tests/calldata-PoapBridge.tests.json",
+      "index": 0,
+      "description": "Mint POAP token"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-erc-1155.tests.json",
+      "index": 0,
+      "description": "Lazy Mint ERC-1155"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-erc-721.tests.json",
+      "index": 0,
+      "description": "Lazy Mint ERC-721"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-exchange-v2-meta-tx.tests.json",
+      "index": 0,
+      "description": "Meta Transaction"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-exchange-v2.tests.json",
+      "index": 0,
+      "description": "List Order"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-exchange-wrapper.tests.json",
+      "index": 0,
+      "description": "List Order"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.3.0.tests.json",
+      "index": 0,
+      "description": "Add signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.3.0.tests.json",
+      "index": 1,
+      "description": "Remove signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.3.0.tests.json",
+      "index": 2,
+      "description": "Swap signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.4.1.tests.json",
+      "index": 0,
+      "description": "Setup Safe - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeL2-1.3.0.tests.json",
+      "index": 0,
+      "description": "Setup Safe - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeL2-1.3.0.tests.json",
+      "index": 1,
+      "description": "sign multisig operation - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeL2-1.3.0.tests.json",
+      "index": 2,
+      "description": "Add signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeProxyFactory-1.3.0.tests.json",
+      "index": 0,
+      "description": "Create Safe - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 0,
+      "description": "claim exited assets - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 1,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 2,
+      "description": "enter exit queue - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 3,
+      "description": "Update & Deposit - chain 1"
+    },
+    {
+      "file": "registry/smartcredit/tests/eip712-smartcredit.tests.json",
+      "index": 0,
+      "description": "SmartCredit.io"
+    },
+    {
+      "file": "registry/starkgate/tests/calldata-StarkGate-STRK.tests.json",
+      "index": 0,
+      "description": "Bridge - chain 1"
+    },
+    {
+      "file": "registry/swell/tests/calldata-swell.tests.json",
+      "index": 0,
+      "description": "Approve spender - chain 1"
+    },
+    {
+      "file": "registry/swell/tests/calldata-swell.tests.json",
+      "index": 1,
+      "description": "Transfer Tokens - chain 1"
+    },
+    {
+      "file": "registry/swissborg/tests/calldata-ChsbToBorgMigrator.tests.json",
+      "index": 0,
+      "description": "Migrate CHSB to BORG - chain 1"
+    },
+    {
+      "file": "registry/swissborg/tests/calldata-NttManager.tests.json",
+      "index": 0,
+      "description": "Bridge BORG - chain 1"
+    },
+    {
+      "file": "registry/swissborg/tests/calldata-WormholeTransceiver.tests.json",
+      "index": 0,
+      "description": "Receive Bridged BORG - chain 1"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-arbitrum-arb-token.tests.json",
+      "index": 0,
+      "description": "ARB token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-arbitrum-core-governor.tests.json",
+      "index": 0,
+      "description": "Arbitrum Foundation: Core Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-arbitrum-treasury-governor.tests.json",
+      "index": 0,
+      "description": "Arbitrum Foundation: Treasury Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-bitcoin-governor.tests.json",
+      "index": 0,
+      "description": "Gitcoin Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-bravo-governor.tests.json",
+      "index": 0,
+      "description": "Uniswap Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-ens-governor.tests.json",
+      "index": 0,
+      "description": "ENS Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-ens-token.tests.json",
+      "index": 0,
+      "description": "ENS token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-gtk-token.tests.json",
+      "index": 0,
+      "description": "GTK token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-hop-governor.tests.json",
+      "index": 0,
+      "description": "Hop Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-hop-token.tests.json",
+      "index": 0,
+      "description": "HOP token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-pool-token.tests.json",
+      "index": 0,
+      "description": "POOL token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-pooltogether-governor.tests.json",
+      "index": 0,
+      "description": "PoolTogether Governor Alpha"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-uni-token.tests.json",
+      "index": 0,
+      "description": "UNI token"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-Bridge.tests.json",
+      "index": 0,
+      "description": "Reveal a canonical L1 tBTC deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-Bridge.tests.json",
+      "index": 1,
+      "description": "Reveal a cross-chain tBTC deposit with destination owner data"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-Bridge.tests.json",
+      "index": 2,
+      "description": "Request a direct bridge redemption"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L1BitcoinDepositor-address.tests.json",
+      "index": 0,
+      "description": "Initialize a Sepolia Base-bound L1 Bitcoin deposit with an EVM owner"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L1BitcoinDepositor-bytes32.tests.json",
+      "index": 0,
+      "description": "Initialize a Base-bound L1 Bitcoin deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L1BitcoinRedeemer.tests.json",
+      "index": 0,
+      "description": "L1 Bitcoin redeemer request for a cross-chain redemption"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2BitcoinDepositor.tests.json",
+      "index": 0,
+      "description": "Initialize a Base L2 Bitcoin deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2BitcoinRedeemer.tests.json",
+      "index": 0,
+      "description": "Base L2 tBTC redemption request to Bitcoin"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2WormholeGateway.tests.json",
+      "index": 0,
+      "description": "Bridge native tBTC from Base to Ethereum"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2WormholeGateway.tests.json",
+      "index": 1,
+      "description": "Claim bridged tBTC through the L2 Wormhole Gateway"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 0,
+      "description": "Stake T for tBTC fee waivers"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 1,
+      "description": "Start unstaking T"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 2,
+      "description": "Finalize unstaking T to the connected wallet"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 3,
+      "description": "Set a delegatee for fee waiver accounting"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 4,
+      "description": "Restrict fee waivers to redemptions"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-TBTC.tests.json",
+      "index": 0,
+      "description": "L1 tBTC redemption through TBTC.approveAndCall"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-TBTCVault.tests.json",
+      "index": 0,
+      "description": "Request optimistic mint finalization for a deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-TBTCVault.tests.json",
+      "index": 1,
+      "description": "Finalize optimistic mint for a deposit"
+    },
+    {
+      "file": "registry/uniswap/tests/calldata-UniswapV3Router02.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/uniswap/tests/calldata-UniswapV3Router02.tests.json",
+      "index": 1,
+      "description": "swap - chain 1"
+    },
+    {
+      "file": "registry/uniswap/tests/calldata-UniswapV3Router02.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/uniswap/tests/calldata-UniswapV3Router02.tests.json",
+      "index": 3,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-UniswapX-DutchOrder.tests.json",
+      "index": 0,
+      "description": "UniswapX Dutch Order"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-UniswapX-ExclusiveDutchOrder.tests.json",
+      "index": 0,
+      "description": "UniswapX Exclusive Dutch Order"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-UniswapX-LimitOrder.tests.json",
+      "index": 0,
+      "description": "UniswapX Limit Order"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-uniswap-V2DutchOrder.tests.json",
+      "index": 0,
+      "description": "UniswapX V2 Dutch Order"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-uniswap-permit2.tests.json",
+      "index": 0,
+      "description": "Authorize spending of token"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-uniswap-permit2.tests.json",
+      "index": 1,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/walletconnect/tests/calldata-wct.tests.json",
+      "index": 0,
+      "description": "Send - chain 1"
+    },
+    {
+      "file": "registry/walletconnect/tests/calldata-wct.tests.json",
+      "index": 1,
+      "description": "Approve - chain 1"
+    },
+    {
+      "file": "registry/weth/tests/calldata-weth.tests.json",
+      "index": 0,
+      "description": "Wrap - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 0,
+      "description": "Stake POL - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 1,
+      "description": "Unstake POL - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 2,
+      "description": "Claim unstaked POL - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 3,
+      "description": "Withdraw POL rewards - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-usde-vault.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-usde-vault.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    }
+  ],
+  "cases": [
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV3.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-AggregationRouterV3.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/calldata-NativeOrderFactory.tests.json",
+      "index": 0,
+      "description": "create order - chain 1"
+    },
+    {
+      "file": "registry/1inch/tests/eip712-1inch-limit-order.tests.json",
+      "index": 0,
+      "description": "1inch limit order - swap DAI for USDC"
+    },
+    {
+      "file": "registry/1inch/tests/eip712-AggregationRouterV6.tests.json",
+      "index": 0,
+      "description": "1inch Order"
+    },
+    {
+      "file": "registry/aave/tests/calldata-WrappedTokenGatewayV3.tests.json",
+      "index": 1,
+      "description": "Repay loan - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv2.tests.json",
+      "index": 0,
+      "description": "Repay loan - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 0,
+      "description": "Repay loan - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 1,
+      "description": "Manage collateral - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 3,
+      "description": "Borrow - chain 1"
+    },
+    {
+      "file": "registry/aave/tests/calldata-lpv3.tests.json",
+      "index": 4,
+      "description": "Supply - chain 1"
+    },
+    {
+      "file": "registry/benqi/tests/calldata-sAVAX.tests.json",
+      "index": 3,
+      "description": "Redeem Overdue - chain 43114"
+    },
+    {
+      "file": "registry/consensus-specs/tests/calldata-DepositContract.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/degate/tests/eip712-degate.tests.json",
+      "index": 0,
+      "description": "DeGate AccountUpdate"
+    },
+    {
+      "file": "registry/ethena/tests/calldata-ethena.tests.json",
+      "index": 1,
+      "description": "Unstake - chain 1"
+    },
+    {
+      "file": "registry/figment/tests/calldata-figment-batch-deposit.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault-dev.tests.json",
+      "index": 0,
+      "description": "Stake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault-dev.tests.json",
+      "index": 1,
+      "description": "Unstake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault-dev.tests.json",
+      "index": 2,
+      "description": "Claim ftUSD rewards"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault.tests.json",
+      "index": 0,
+      "description": "Stake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault.tests.json",
+      "index": 1,
+      "description": "Unstake ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-EpochRewardsVault.tests.json",
+      "index": 2,
+      "description": "Claim ftUSD rewards"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem-dev.tests.json",
+      "index": 0,
+      "description": "Buy ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem.tests.json",
+      "index": 0,
+      "description": "Buy ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-MintAndRedeem.tests.json",
+      "index": 1,
+      "description": "Sell ftUSD"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 0,
+      "description": "List FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 1,
+      "description": "Edit FT PUT listing"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 2,
+      "description": "Remove FT PUT listing"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 3,
+      "description": "Buy FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PftMarketplace.tests.json",
+      "index": 4,
+      "description": "Accept FT PUT offer"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PutManager.tests.json",
+      "index": 0,
+      "description": "Invest in FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PutManager.tests.json",
+      "index": 1,
+      "description": "Divest FT PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-PutManager.tests.json",
+      "index": 2,
+      "description": "Withdraw FT from PUT"
+    },
+    {
+      "file": "registry/flyingtulip/tests/calldata-SessionManager.tests.json",
+      "index": 0,
+      "description": "Create ftUSD session"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-LeverageRfqEngine.tests.json",
+      "index": 0,
+      "description": "Sign spot order"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-PftMarketplace-BuyOffer.tests.json",
+      "index": 0,
+      "description": "Make FT PUT offer"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SessionManager-FT.tests.json",
+      "index": 0,
+      "description": "Create FT session"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SessionManager-ftUSD.tests.json",
+      "index": 0,
+      "description": "Create ftUSD session"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SpotOrderCancel.tests.json",
+      "index": 0,
+      "description": "Cancel spot order"
+    },
+    {
+      "file": "registry/flyingtulip/tests/eip712-SpotOrderCancel.tests.json",
+      "index": 1,
+      "description": "Cancel TP/SL orders"
+    },
+    {
+      "file": "registry/hyperliquid/tests/eip712-withdraw.tests.json",
+      "index": 0,
+      "description": "Hyperliquid withdraw - 1 USDC"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Aave-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Euler-Yield.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-Prime.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Gauntlet-USDC-Core-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-MEV-Capital.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Smokehouse-USDC-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDC-Morpho-Steakhouse-USDC-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Aave-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Compound-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Euler-Yield.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-Prime.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-USDT-Core-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Gauntlet-USDT-Prime.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Smokehouse-USDT-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-USDT-Morpho-Steakhouse-USDT-multisig.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WBTC-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WETH-Aave-v3.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WETH-Morpho-Gauntlet-Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-Vault-WETH-Morpho-MEV-Capital.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/kiln/tests/calldata-kiln-batch-exit.tests.json",
+      "index": 0,
+      "description": "Request Validator Exit - chain 1"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 2,
+      "description": "Layerswap: LayerswapDepository: addToWhitelist"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 3,
+      "description": "Layerswap: LayerswapDepository: removeFromWhitelist"
+    },
+    {
+      "file": "registry/layerswap/tests/calldata-LayerswapDepository.tests.json",
+      "index": 4,
+      "description": "Layerswap: LayerswapDepository: updateWhitelistedAddress"
+    },
+    {
+      "file": "registry/ledgerquest/tests/eip712-ledgerquest.tests.json",
+      "index": 0,
+      "description": "Mint"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 0,
+      "description": "Act"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 4,
+      "description": "follow_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 5,
+      "description": "link"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 6,
+      "description": "link_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 8,
+      "description": "mirror"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 10,
+      "description": "Post"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 11,
+      "description": "post_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 12,
+      "description": "Quote"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 13,
+      "description": "quote_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 14,
+      "description": "set_block_status"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 15,
+      "description": "SetProfileMetadataURI"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 16,
+      "description": "set_block_status_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 17,
+      "description": "Set Follow Module"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-lenshub.tests.json",
+      "index": 18,
+      "description": "set_profile_metadata_with_sign"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-token-handle-registry.tests.json",
+      "index": 0,
+      "description": "unlink_with_sig"
+    },
+    {
+      "file": "registry/lens/tests/eip712-lens-token-handle-registry.tests.json",
+      "index": 1,
+      "description": "unlink"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 2,
+      "description": "claim withdrawal - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 3,
+      "description": "claim withdrawals - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 4,
+      "description": "Transfer unstETH NFT - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-WithdrawalQueueERC721.tests.json",
+      "index": 5,
+      "description": "Transfer unstETH NFT - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH-referral-staker.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/lido/tests/calldata-wstETH.tests.json",
+      "index": 6,
+      "description": "Permit spending - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 3,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 4,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 5,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lifi/tests/calldata-LIFIDiamond.tests.json",
+      "index": 6,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/lombard/tests/calldata-lbtc-mainnet.tests.json",
+      "index": 2,
+      "description": "Redeem BTC - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-9summits-9SUSDC11Core.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-9summits-9SUSDC11Core.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 0,
+      "description": "Borrow from Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 1,
+      "description": "Repay on Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 2,
+      "description": "Supply on Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 3,
+      "description": "Supply Collateral on Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 4,
+      "description": "Withdraw from Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBlue.tests.json",
+      "index": 5,
+      "description": "Withdraw Collateral from Morpho Market - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-MorphoBundlerV3.tests.json",
+      "index": 0,
+      "description": "Bundler3 Multicall - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbETH.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-block_analitica-bbUSDT.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtDAIcore.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWBTCc.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWETH.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtWETHe.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gteUSDc.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-gtusdcf.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-mhyETH.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-midasUSDC.tests.json",
+      "index": 0,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-sbMorphoUSDC.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-gauntlet-sbMorphotBTC.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-hakutora-hUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-hakutora-hUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-leadblock-USDC-RWA.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC.eUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MC.eUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-mev_capital-MCwBTC.tests.json",
+      "index": 0,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7USDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-Re7USDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-fxUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-re7_labs-fxUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-sparkdao-spDAI.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-sparkdao-spDAI.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqDAI.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqDAI.tests.json",
+      "index": 2,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDC.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-bbqUSDT.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakRUSD.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDT.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDT.tests.json",
+      "index": 1,
+      "description": "Withdraw - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDTlite.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakUSDTlite.tests.json",
+      "index": 1,
+      "description": "Mint - chain 1"
+    },
+    {
+      "file": "registry/morpho/tests/calldata-steakhouse_financial-steakWBTC.tests.json",
+      "index": 0,
+      "description": "Deposit - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 3,
+      "description": "Wrap/Unwrap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 4,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 5,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/okx/tests/calldata-OkxDexRouterV1.0.7-multi-commission.tests.json",
+      "index": 6,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/ondo-finance/tests/calldata-GMTokenLimitOrder.tests.json",
+      "index": 6,
+      "description": "Cancel limit order on Ethereum"
+    },
+    {
+      "file": "registry/opensea/tests/eip712-opensea.tests.json",
+      "index": 0,
+      "description": "OpenSea Listing"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-EigenPodManager.tests.json",
+      "index": 0,
+      "description": "Create EigenLayerPod - chain 1"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-P2pOrgUnlimitedEthDepositor.tests.json",
+      "index": 0,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/p2p/tests/calldata-P2pSsvProxyFactory.tests.json",
+      "index": 0,
+      "description": "Stake ETH with SSV - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 1,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 2,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 3,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 4,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 5,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 6,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 7,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/calldata-AugustusSwapper-v6.2.tests.json",
+      "index": 8,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/paraswap/tests/eip712-Velora-DeltaV2.tests.json",
+      "index": 0,
+      "description": "Swap order"
+    },
+    {
+      "file": "registry/paraswap/tests/eip712-paraswap.tests.json",
+      "index": 0,
+      "description": "AugustusRFQ ERC20 order"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-arbitrum-usds.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-joe.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-avalanche_c_chain-yetiswap.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-dai.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/permit/tests/eip712-permit-ethereum-usdc.tests.json",
+      "index": 0,
+      "description": "Authorize spending of tokens"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-erc-721.tests.json",
+      "index": 0,
+      "description": "Lazy Mint ERC-721"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-exchange-v2-meta-tx.tests.json",
+      "index": 0,
+      "description": "Meta Transaction"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-exchange-v2.tests.json",
+      "index": 0,
+      "description": "List Order"
+    },
+    {
+      "file": "registry/rarible/tests/eip712-rarible-exchange-wrapper.tests.json",
+      "index": 0,
+      "description": "List Order"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.3.0.tests.json",
+      "index": 0,
+      "description": "Add signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.3.0.tests.json",
+      "index": 1,
+      "description": "Remove signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-Safe-1.3.0.tests.json",
+      "index": 2,
+      "description": "Swap signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeL2-1.3.0.tests.json",
+      "index": 0,
+      "description": "Setup Safe - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeL2-1.3.0.tests.json",
+      "index": 2,
+      "description": "Add signer - chain 1"
+    },
+    {
+      "file": "registry/safe/tests/calldata-SafeProxyFactory-1.3.0.tests.json",
+      "index": 0,
+      "description": "Create Safe - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 0,
+      "description": "claim exited assets - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 1,
+      "description": "Stake ETH - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 2,
+      "description": "enter exit queue - chain 1"
+    },
+    {
+      "file": "registry/serenita/tests/calldata-EthVault.tests.json",
+      "index": 3,
+      "description": "Update & Deposit - chain 1"
+    },
+    {
+      "file": "registry/smartcredit/tests/eip712-smartcredit.tests.json",
+      "index": 0,
+      "description": "SmartCredit.io"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-arbitrum-arb-token.tests.json",
+      "index": 0,
+      "description": "ARB token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-arbitrum-core-governor.tests.json",
+      "index": 0,
+      "description": "Arbitrum Foundation: Core Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-arbitrum-treasury-governor.tests.json",
+      "index": 0,
+      "description": "Arbitrum Foundation: Treasury Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-bitcoin-governor.tests.json",
+      "index": 0,
+      "description": "Gitcoin Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-bravo-governor.tests.json",
+      "index": 0,
+      "description": "Uniswap Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-ens-governor.tests.json",
+      "index": 0,
+      "description": "ENS Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-ens-token.tests.json",
+      "index": 0,
+      "description": "ENS token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-gtk-token.tests.json",
+      "index": 0,
+      "description": "GTK token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-hop-governor.tests.json",
+      "index": 0,
+      "description": "Hop Governor"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-hop-token.tests.json",
+      "index": 0,
+      "description": "HOP token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-pool-token.tests.json",
+      "index": 0,
+      "description": "POOL token"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-pooltogether-governor.tests.json",
+      "index": 0,
+      "description": "PoolTogether Governor Alpha"
+    },
+    {
+      "file": "registry/tally/tests/eip712-tally-ethereum-uni-token.tests.json",
+      "index": 0,
+      "description": "UNI token"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-Bridge.tests.json",
+      "index": 0,
+      "description": "Reveal a canonical L1 tBTC deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-Bridge.tests.json",
+      "index": 1,
+      "description": "Reveal a cross-chain tBTC deposit with destination owner data"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-Bridge.tests.json",
+      "index": 2,
+      "description": "Request a direct bridge redemption"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L1BitcoinDepositor-address.tests.json",
+      "index": 0,
+      "description": "Initialize a Sepolia Base-bound L1 Bitcoin deposit with an EVM owner"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L1BitcoinDepositor-bytes32.tests.json",
+      "index": 0,
+      "description": "Initialize a Base-bound L1 Bitcoin deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L1BitcoinRedeemer.tests.json",
+      "index": 0,
+      "description": "L1 Bitcoin redeemer request for a cross-chain redemption"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2BitcoinDepositor.tests.json",
+      "index": 0,
+      "description": "Initialize a Base L2 Bitcoin deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2BitcoinRedeemer.tests.json",
+      "index": 0,
+      "description": "Base L2 tBTC redemption request to Bitcoin"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2WormholeGateway.tests.json",
+      "index": 0,
+      "description": "Bridge native tBTC from Base to Ethereum"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-L2WormholeGateway.tests.json",
+      "index": 1,
+      "description": "Claim bridged tBTC through the L2 Wormhole Gateway"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 0,
+      "description": "Stake T for tBTC fee waivers"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 1,
+      "description": "Start unstaking T"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 2,
+      "description": "Finalize unstaking T to the connected wallet"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 3,
+      "description": "Set a delegatee for fee waiver accounting"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-RebateStaking.tests.json",
+      "index": 4,
+      "description": "Restrict fee waivers to redemptions"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-TBTCVault.tests.json",
+      "index": 0,
+      "description": "Request optimistic mint finalization for a deposit"
+    },
+    {
+      "file": "registry/threshold/tests/calldata-TBTCVault.tests.json",
+      "index": 1,
+      "description": "Finalize optimistic mint for a deposit"
+    },
+    {
+      "file": "registry/uniswap/tests/calldata-UniswapV3Router02.tests.json",
+      "index": 0,
+      "description": "Swap - chain 1"
+    },
+    {
+      "file": "registry/uniswap/tests/calldata-UniswapV3Router02.tests.json",
+      "index": 1,
+      "description": "swap - chain 1"
+    },
+    {
+      "file": "registry/uniswap/tests/eip712-uniswap-permit2.tests.json",
+      "index": 0,
+      "description": "Authorize spending of token"
+    },
+    {
+      "file": "registry/weth/tests/calldata-weth.tests.json",
+      "index": 0,
+      "description": "Wrap - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 0,
+      "description": "Stake POL - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 1,
+      "description": "Unstake POL - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 2,
+      "description": "Claim unstaked POL - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-pol-validator.tests.json",
+      "index": 3,
+      "description": "Withdraw POL rewards - chain 1"
+    },
+    {
+      "file": "registry/yieldxyz/tests/calldata-yieldxyz-usde-vault.tests.json",
+      "index": 1,
+      "description": "Redeem - chain 1"
+    }
+  ]
+}
